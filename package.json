@@ -63,7 +63,7 @@
     "prepare": "lefthook install"
   },
   "devDependencies": {
-    "bun-types": "1.4.1",
+    "bun-types": "1.4.2",
     "lefthook": "^2.1.6",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
